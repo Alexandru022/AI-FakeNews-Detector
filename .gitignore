@@ -1,0 +1,24 @@
+# Pachete Frontend (Angular/Node)
+node_modules/
+dist/
+
+# Pachete Backend (Java/Spring etc.)
+target/
+.mvn/
+*.jar
+
+# Medii Python și fișiere cache pentru Modelul AI
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Modele AI și Seturi de date masive (opțional, dar recomandat)
+*.csv
+*.h5
+*.pt
+*.pth
+
+# Setări ale mediului de dezvoltare
+.idea/
+.vscode/
